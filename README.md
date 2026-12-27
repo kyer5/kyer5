@@ -1,3 +1,12 @@
+<!-- pokeailday-pet:start -->
+<!-- pokeailday-pet:mac 222c9b52-d4c3-4cf8-9203-fa37677358bd -->
+<div align="center">
+<a href="https://pokeailday.com/#github-pet">
+  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="640" />
+</a>
+</div>
+<!-- pokeailday-pet:end -->
+
 <div>
   <samp>
     강예린 ﹒ Backend Developer <img align="center" width="22px" src="https://github.githubassets.com/images/mona-loading-dark.gif"/>
