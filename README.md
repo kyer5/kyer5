@@ -1,15 +1,11 @@
+<!-- pokeailday-pet:start -->
+<!-- pokeailday-pet:mac 222c9b52-d4c3-4cf8-9203-fa37677358bd -->
+<a href="https://pokeailday.com/#github-pet"><img align="right" src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="320" /></a>
+<!-- pokeailday-pet:end -->
 <div>
   <samp>
     강예린 ﹒ Backend Developer <img align="center" width="22px" src="https://github.githubassets.com/images/mona-loading-dark.gif"/>
-    <!-- pokeailday-pet:start -->
-    <!-- pokeailday-pet:mac 222c9b52-d4c3-4cf8-9203-fa37677358bd -->
-    <a href="https://pokeailday.com/#github-pet"><img align="center" src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="320" /></a>
-    <!-- pokeailday-pet:end -->
-  </samp>
-</div>
-<br>
-<div>
-  <samp>
+    <br><br>
     <p>🔗 Me</p>
     <a href="https://www.linkedin.com/in/kyer5/">LinkedIn</a> | <a href="https://kyer5.tistory.com/">Blog</a>
     <br><br>
