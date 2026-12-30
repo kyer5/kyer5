@@ -7,7 +7,7 @@
     강예린 ﹒ Backend Developer <img align="center" width="22px" src="https://github.githubassets.com/images/mona-loading-dark.gif"/>
     <br><br>
     <p>🔗 Me</p>
-    <a href="https://www.linkedin.com/in/kyer5/">LinkedIn</a> | <a href="https://kyer5.tistory.com/">Blog</a>
+    <a href="https://www.linkedin.com/in/kyer5/">LinkedIn</a>
     <br><br>
     <p>💼 Work</p>
     - Terais <sub>﹒ Software Engineer, 2026.05 - ing</sub> <br>
